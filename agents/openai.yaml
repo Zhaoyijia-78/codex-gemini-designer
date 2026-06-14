@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Gemini Designer"
+  short_description: "Route design work from Codex to Gemini."
+  default_prompt: "Use $codex-gemini-designer to turn this product idea into a polished UI design brief and implementation-ready prototype."
